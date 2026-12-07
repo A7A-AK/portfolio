@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ammar, Full-stack web developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Ammar, a 20-year-old full-stack web developer and Computer Engineering student who builds and deploys web apps, backends, automations, and self-hosted servers."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Ammar</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Toggle light and dark theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a
+          href="https://t.me/a6km4"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21.944 4.21a1.25 1.25 0 0 0-1.3-.2L2.9 10.97a1.25 1.25 0 0 0 .08 2.35l4.46 1.48 1.7 5.26a1.1 1.1 0 0 0 1.84.42l2.54-2.54 4.46 3.29a1.25 1.25 0 0 0 1.96-.75l2.8-14.95a1.25 1.25 0 0 0-.8-1.32ZM9.46 14.3l8.67-5.94-6.98 7.56-.32 2.9-1.37-4.52Z"/>
+          </svg>
+          <span>Telegram</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for projects &amp; collaborations
+          </p>
+          <h1 class="hero-title">
+            Hi, I'm <span class="accent">Ammar</span>.
+          </h1>
+          <p class="hero-subtitle">
+            Full-stack web developer and Computer Engineering student
+          </p>
+          <p class="hero-desc">
+            I am 20 years old. I build and deploy web applications, backend APIs, n8n automations, and self-hosted servers.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View deployed work</a>
+            <a
+              href="https://t.me/a6km4"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.944 4.21a1.25 1.25 0 0 0-1.3-.2L2.9 10.97a1.25 1.25 0 0 0 .08 2.35l4.46 1.48 1.7 5.26a1.1 1.1 0 0 0 1.84.42l2.54-2.54 4.46 3.29a1.25 1.25 0 0 0 1.96-.75l2.8-14.95a1.25 1.25 0 0 0-.8-1.32ZM9.46 14.3l8.67-5.94-6.98 7.56-.32 2.9-1.37-4.52Z"/>
+              </svg>
+              <span>Contact on Telegram</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <div class="photo-frame">
+            <img
+              src="assets/ammar.jpg"
+              alt="Portrait of Ammar"
+              class="profile-photo"
+              width="320"
+              height="320"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">01 / About</p>
+          <h2 class="section-title">About me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am a 20-year-old Computer Engineering student and full-stack web developer. I design
+              databases, write backend APIs, build web interfaces, and deploy them to production.
+            </p>
+            <p>
+              I also run my own homelab and build n8n automations. I manage Linux servers, reverse
+              proxies, and local networking to keep my own services online.
+            </p>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-value">20</span>
+              <span class="stat-label">Years old</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">5</span>
+              <span class="stat-label">Deployed systems</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">B.S.</span>
+              <span class="stat-label">Computer Engineering</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">24/7</span>
+              <span class="stat-label">Personal homelab</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">02 / Expertise</p>
+          <h2 class="section-title">What I work with</h2>
+        </div>
+
+        <div class="expertise-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Frontend development</h3>
+            <p>
+              I build web interfaces with HTML, CSS, JavaScript, and TypeScript that work on desktop
+              and mobile screens.
+            </p>
+            <ul class="tag-list">
+              <li>HTML and CSS</li>
+              <li>JavaScript and TypeScript</li>
+              <li>Responsive UI</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">{ }</div>
+            <h3>Backend and APIs</h3>
+            <p>
+              I write server code, REST APIs, authentication flows, database schemas, and store
+              order logic.
+            </p>
+            <ul class="tag-list">
+              <li>REST APIs</li>
+              <li>Databases</li>
+              <li>Auth and storage</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">n8n</div>
+            <h3>Workflow automation</h3>
+            <p>
+              I build n8n workflows that connect webhooks, APIs, and scheduled jobs so data moves
+              between services without manual work.
+            </p>
+            <ul class="tag-list">
+              <li>n8n</li>
+              <li>Webhooks</li>
+              <li>API integrations</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">ops</div>
+            <h3>Homelab and deployment</h3>
+            <p>
+              I self-host web apps on Linux with Docker and reverse proxies, and deploy static sites
+              on Cloudflare Pages with custom domains.
+            </p>
+            <ul class="tag-list">
+              <li>Linux</li>
+              <li>Docker</li>
+              <li>Cloudflare</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">03 / Projects</p>
+          <h2 class="section-title">Completed and deployed</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="badge badge-live">Deployed</span>
+              <!-- REPLACE: Add live URL and GitHub repo URL -->
+              <div class="project-links">
+                <a href="#" class="text-link" aria-label="Live demo for Photo and video gallery">Live</a>
+                <a href="#" class="text-link" aria-label="Source code for Photo and video gallery">Code</a>
+              </div>
+            </div>
+            <h3>Photo and video gallery hosting system</h3>
+            <p>
+              A full-stack media hosting app where users upload, organize, and stream photos and
+              videos in a web gallery.
+            </p>
+            <ul class="tag-list">
+              <li>Full-stack</li>
+              <li>Media storage</li>
+              <li>Streaming</li>
+            </ul>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="badge badge-live">Deployed</span>
+              <div class="project-links">
+                <a href="#" class="text-link" aria-label="Live demo for Note-taking app">Live</a>
+                <a href="#" class="text-link" aria-label="Source code for Note-taking app">Code</a>
+              </div>
+            </div>
+            <h3>Note-taking app</h3>
+            <p>
+              A web app for writing, organizing, and searching notes with persistent storage.
+            </p>
+            <ul class="tag-list">
+              <li>Web app</li>
+              <li>CRUD</li>
+              <li>Full-stack</li>
+            </ul>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="badge badge-live">Deployed</span>
+              <div class="project-links">
+                <a href="#" class="text-link" aria-label="Details for Sewing supply store backend">API docs</a>
+              </div>
+            </div>
+            <h3>Sewing supply store backend</h3>
+            <p>
+              A complete backend for a sewing supply shop. It handles the product catalog, inventory
+              updates, and customer orders.
+            </p>
+            <ul class="tag-list">
+              <li>Backend</li>
+              <li>E-commerce</li>
+              <li>REST API</li>
+            </ul>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="badge badge-active">Active</span>
+              <div class="project-links">
+                <a href="#" class="text-link" aria-label="Details for n8n automations">Workflows</a>
+              </div>
+            </div>
+            <h3>n8n automations</h3>
+            <p>
+              Production n8n workflows that send notifications, sync data, and run webhook tasks
+              across my services.
+            </p>
+            <ul class="tag-list">
+              <li>n8n</li>
+              <li>Webhooks</li>
+              <li>Automation</li>
+            </ul>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="card project-card project-card-wide">
+            <div class="project-top">
+              <span class="badge badge-active">Running 24/7</span>
+            </div>
+            <h3>Personal homelab</h3>
+            <p>
+              My self-hosted server setup. It runs containerized apps, reverse proxies, and internal
+              tools for my deployed projects and networking experiments.
+            </p>
+            <ul class="tag-list">
+              <li>Self-hosting</li>
+              <li>Linux</li>
+              <li>Docker</li>
+              <li>Networking</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <p class="section-label">04 / Contact</p>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="contact-desc">
+            If you have a project in mind or want to talk about web development or homelabs,
+            message me on Telegram.
+          </p>
+
+          <div class="contact-actions">
+            <a
+              href="https://t.me/a6km4"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.944 4.21a1.25 1.25 0 0 0-1.3-.2L2.9 10.97a1.25 1.25 0 0 0 .08 2.35l4.46 1.48 1.7 5.26a1.1 1.1 0 0 0 1.84.42l2.54-2.54 4.46 3.29a1.25 1.25 0 0 0 1.96-.75l2.8-14.95a1.25 1.25 0 0 0-.8-1.32ZM9.46 14.3l8.67-5.94-6.98 7.56-.32 2.9-1.37-4.52Z"/>
+              </svg>
+              <span>Message me on Telegram</span>
+            </a>
+
+            <button
+              type="button"
+              id="copy-email-btn"
+              class="btn btn-secondary btn-lg"
+              data-email="ammarkadhum92@gmail.com"
+            >
+              <span>Copy email</span>
+            </button>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/A7A-AK" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+            <!-- REPLACE: Your LinkedIn URL (or remove if not needed) -->
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Ammar. Hosted on Cloudflare Pages.</p>
+      <a href="#top" class="text-link">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
